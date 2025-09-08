@@ -1,0 +1,83 @@
+body {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+h2{
+    color: #333;
+}
+
+.app-container {
+    background: #ffc107;
+    border-radius: 12px;
+    padding: 15px;
+    width: 400px;
+}
+
+.note-form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.note-form textarea {
+    background: #333;
+    color: white;
+    width: 300px;
+    height: 60px;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    resize: none;
+}
+
+.save-btn {
+    color: rgb(255, 255, 255);
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    margin: 5px 0 0;
+}
+
+.note-list {
+    margin-top: 10px;
+}
+
+.note-item {
+    background: #333;
+    color: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ffc107;
+}
+
+.note-actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 8px;
+    font-size: 16px;
+    color: white;
+}
+
+.note-actions button:hover {
+    color: #ffc107;
+}
+
+.edit-btn,
+.delete-btn {
+    background: #333;
+    color: white;
+    cursor: pointer;
+}
